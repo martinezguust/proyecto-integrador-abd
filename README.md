@@ -4,6 +4,7 @@
 **Modalidad:** Equipos 5 integrantes  
 **Entorno:** SQL Server 2022 (Docker / Local) + Control de Versiones en Git (GitHub / GitLab)  
 **Base de Datos:** `AdventureWorks2014`
+**Link de descarga del respaldo:**  https://drive.google.com/file/d/1lwila-guUwA1A6WOgP9HbKcHP0winRps/view?usp=sharing
 
 ---
 
